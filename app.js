@@ -238,11 +238,111 @@ const sectionGroups = {
     }
   ],
   implant: [
-    { id: 'immediate', title: '발치즉시 임플란트', kicker: 'IMPLANT · IMMEDIATE', intro: '발치가 필요한 치아의 상태를 확인한 뒤 발치와 임플란트 식립을 함께 진행할 수 있는지 검토합니다.', steps: [['01', '발치 부위 검사', '염증과 잇몸뼈 상태를 확인합니다.'], ['02', '적용 가능성', '동시 식립 가능 여부를 판단합니다.'], ['03', '식립·보존', '필요한 처치를 계획대로 진행합니다.'], ['04', '보철·관리', '회복 후 최종 보철을 계획합니다.']], detailsTitle: '즉시 식립 확인 항목', details: [['염증 상태', '감염과 염증 여부 확인', '상태에 따라 적용 제한'], ['잇몸뼈', '식립 안정성 확인', '필요 시 뼈이식 검토'], ['임시 보철', '기능과 심미 회복 계획', '실제 계획은 상담 후 확정']], faqs: [['모든 발치에 즉시 식립이 가능한가요?', '염증과 잇몸뼈 상태에 따라 적용되지 않을 수 있습니다.'], ['즉시 식립이면 치료가 빨리 끝나나요?', '최종 보철까지의 기간은 개인 상태와 회복 과정에 따라 달라집니다.']] },
-    { id: 'navigation', title: '네비게이션 임플란트', kicker: 'IMPLANT · NAVIGATION', intro: '검사 데이터를 바탕으로 식립 위치와 방향을 미리 계획하는 디지털 임플란트 진료입니다.', steps: [['01', '데이터 채득', '필요한 영상과 구강 데이터를 확인합니다.'], ['02', '3D 시뮬레이션', '식립 위치와 보철을 계획합니다.'], ['03', '가이드 제작', '실제 장비와 방법은 병원 자료로 확정합니다.'], ['04', '식립·관리', '치료 후 정기관리까지 안내합니다.']], detailsTitle: '네비게이션 진료 안내', details: [['디지털 진단', '3D 자료를 통한 계획', '장비 보유 여부 확인'], ['식립 가이드', '수술 계획을 반영한 보조 장치', '실제 적용 여부 확인'], ['보철 계획', '최종 보철과 식립 위치 연계', '재료 정보 검수 후 게시']], faqs: [['네비게이션 방식이 모든 환자에게 필요한가요?', '구강 상태와 치료 범위에 따라 적용 여부를 판단합니다.'], ['일반 임플란트와 어떻게 다른가요?', '진단과 계획 방식의 차이를 상담 시 설명합니다.']] },
-    { id: 'bone-graft', title: '뼈이식 임플란트', kicker: 'IMPLANT · BONE GRAFT', intro: '임플란트 식립에 필요한 잇몸뼈의 상태를 확인하고 부족한 경우 보완 가능성을 검토합니다.', steps: [['01', '뼈 상태 확인', '영상 검사를 통해 잇몸뼈를 확인합니다.'], ['02', '이식 계획', '필요한 범위와 방법을 설명합니다.'], ['03', '회복 기간', '이식 부위의 회복을 확인합니다.'], ['04', '임플란트 식립', '상태에 따라 다음 단계를 진행합니다.']], detailsTitle: '뼈이식 진료 항목', details: [['치조골 보존', '발치 후 뼈의 형태를 유지', '적용 여부는 발치 상태에 따라 결정'], ['골이식', '부족한 뼈의 폭·높이 보완', '재료는 상담 후 확정'], ['회복 관리', '이식 부위의 경과 점검', '개인별 관리 안내']], faqs: [['뼈이식은 반드시 필요한가요?', '임플란트 식립 위치와 뼈 상태를 확인한 뒤 결정합니다.'], ['뼈이식 후 바로 임플란트를 하나요?', '이식 범위와 안정성에 따라 순서와 기간이 달라집니다.']] },
-    { id: 'full', title: '전체 임플란트', kicker: 'IMPLANT · FULL ARCH', intro: '여러 치아를 상실했거나 기능 회복이 필요한 경우 전체적인 교합과 잇몸 상태를 함께 계획합니다.', steps: [['01', '전체 검진', '남은 치아와 잇몸 상태를 확인합니다.'], ['02', '교합 설계', '전체 보철의 형태와 위치를 계획합니다.'], ['03', '단계별 식립', '치료 계획에 따라 단계적으로 진행합니다.'], ['04', '유지 관리', '정기검진과 위생관리를 안내합니다.']], detailsTitle: '전체 임플란트 계획', details: [['기능 회복', '저작과 발음까지 고려', '개인별 계획 수립'], ['보철 설계', '얼굴·교합·치아 형태 반영', '실제 보철 자료로 교체'], ['유지 관리', '정기검진과 위생관리', '병원 관리 기준으로 교체']], faqs: [['전체 임플란트는 누구에게 필요한가요?', '치아 상실 범위와 남은 치아 상태를 종합해 결정합니다.'], ['틀니와 비교하면 어떤 차이가 있나요?', '상태와 선호도에 따라 선택지가 달라지므로 상담이 필요합니다.']] },
-    { id: 'revision', title: '임플란트 재수술', kicker: 'IMPLANT · REVISION', intro: '기존 임플란트의 염증·동요·교합 문제를 확인하고, 제거와 재식립이 필요한지 상태를 검토합니다.', steps: [['01', '원인 진단', '실패·염증·교합 문제의 원인을 확인합니다.'], ['02', '조직 평가', '뼈와 잇몸 상태를 살펴 재식립 가능성을 판단합니다.'], ['03', '재식립 계획', '제거·이식·재식립 순서와 방법을 안내합니다.'], ['04', '유지 관리', '회복 과정과 정기검진 계획을 설명합니다.']], detailsTitle: '재수술 확인 항목', details: [['기존 임플란트', '동요·염증·보철 상태 확인', '영상 진단 필요'], ['뼈·잇몸', '재식립에 필요한 조직 상태 평가', '뼈이식 동반 여부 검토'], ['재치료 계획', '제거와 재식립 시기·방법 안내', '개인별 상담 후 확정']], faqs: [['임플란트 재수술은 언제 필요한가요?', '염증, 동요, 뼈 소실 등 상태를 확인한 뒤 필요 여부를 판단합니다.'], ['재수술 후 바로 새 임플란트를 식립하나요?', '뼈와 잇몸 상태에 따라 즉시 재식립 또는 회복 후 진행으로 달라집니다.']] }
+    {
+      id: 'immediate',
+      title: '발치즉시 임플란트',
+      kicker: 'IMPLANT · IMMEDIATE',
+      intro: '발치 당일 임플란트를 식립해 치료 기간을 단축할 수 있는 방식입니다. 적용 가능 여부는 염증과 잇몸뼈 상태를 확인한 뒤 결정합니다.',
+      stepsTitle: '발치즉시 임플란트 순서',
+      steps: [
+        ['01', '진단 및 치료계획', 'CT·구강 검사로 치아·뼈·신경 위치를 파악하고 치료 계획을 세웁니다.', 'images/발치즉시임플란트순서_1.png'],
+        ['02', '발치 후 즉시 식립', '치조골이 보존되고 염증이 적은 경우 발치 직후 임플란트를 식립합니다.', 'images/발치즉시임플란트순서_2.png'],
+        ['03', '소독 및 검진', '시술 부위를 소독하고 식립 상태가 안정적인지 확인합니다.', 'images/발치즉시임플란트순서_3.png'],
+        ['04', '최종 보철물 장착', '뼈와 임플란트가 잘 유착되면 인접치와 어울리는 보철을 장착합니다.', 'images/발치즉시임플란트순서_4.png']
+      ],
+      detailsTitle: '발치즉시 임플란트 장점',
+      details: [
+        ['치료 기간 단축', '발치와 식립을 함께 진행해 시술 단계를 줄입니다.', '전체 치료 기간 단축에 도움'],
+        ['정밀한 시술 계획', '영상 검사로 뼈·신경·각도를 파악해 계획을 세웁니다.', '진단 후 적용 여부 결정'],
+        ['잇몸뼈 보존', '발치 직후 빈 공간에 식립해 잇몸뼈 손상을 줄입니다.', '상태에 따라 뼈이식 검토'],
+        ['회복 기간 단축', '여러 차례 나뉘던 과정을 줄여 회복 부담을 덜어줍니다.', '개인별 회복 속도는 다를 수 있음']
+      ],
+      faqs: [['모든 발치에 즉시 식립이 가능한가요?', '염증과 잇몸뼈 상태에 따라 적용되지 않을 수 있습니다.'], ['즉시 식립이면 치료가 빨리 끝나나요?', '최종 보철까지의 기간은 개인 상태와 회복 과정에 따라 달라집니다.']]
+    },
+    {
+      id: 'navigation',
+      title: '네비게이션 임플란트',
+      kicker: 'IMPLANT · NAVIGATION',
+      intro: 'CT·구강 스캔 데이터를 바탕으로 식립 위치와 방향을 미리 계획하는 디지털 임플란트 진료입니다.',
+      stepsTitle: '네비게이션 임플란트 순서',
+      steps: [
+        ['01', '진단 및 데이터 채득', 'CT·구강 스캔으로 뼈·신경·구강 구조를 확인해 치료 계획을 세웁니다.', 'images/네비게이션임플란트순서_1.png'],
+        ['02', '3D 시뮬레이션', '식립 위치·각도·깊이를 미리 검토해 시술 방향을 정합니다.', 'images/네비게이션임플란트순서_2.png'],
+        ['03', '가이드 제작·식립', '계획에 맞춘 가이드로 필요한 범위만 처치하며 정밀하게 식립합니다.', 'images/네비게이션임플란트순서_3.png'],
+        ['04', '보철·유지 관리', '뼈와 임플란트가 잘 유착되면 최종 보철을 장착하고 정기관리를 안내합니다.', 'images/네비게이션임플란트순서_4.png']
+      ],
+      detailsTitle: '네비게이션 임플란트 장점',
+      details: [
+        ['정밀한 식립 계획', '3D 자료로 위치·각도·깊이를 미리 설계합니다.', '진단 후 적용 여부 결정'],
+        ['절개 부담 감소', '계획된 경로로 식립해 절개 범위를 줄일 수 있습니다.', '상태에 따라 방법 결정'],
+        ['위험 부위 고려', '신경·혈관 등 중요 구조를 반영해 계획을 세웁니다.', '개인별 안전 확인'],
+        ['회복 부담 완화', '불필요한 처치를 줄여 통증·붓기 부담을 덜어줍니다.', '개인별 회복 속도는 다를 수 있음']
+      ],
+      faqs: [['네비게이션 방식이 모든 환자에게 필요한가요?', '구강 상태와 치료 범위에 따라 적용 여부를 판단합니다.'], ['일반 임플란트와 어떻게 다른가요?', '진단과 계획 방식의 차이를 상담 시 설명합니다.']]
+    },
+    {
+      id: 'bone-graft',
+      title: '뼈이식 임플란트',
+      kicker: 'IMPLANT · BONE GRAFT',
+      intro: '임플란트 식립에 필요한 잇몸뼈의 상태를 확인하고, 부족한 경우 보완 가능성을 검토합니다.',
+      stepsTitle: '뼈이식 임플란트 순서',
+      steps: [
+        ['01', '뼈 상태 확인', '영상 검사로 잇몸뼈의 폭·높이와 식립 가능 여부를 확인합니다.', 'images/뼈이식임플란트순서_1.png'],
+        ['02', '이식 계획', '필요한 범위와 방법, 예상 회복 과정을 설명합니다.', 'images/뼈이식임플란트순서_2.png'],
+        ['03', '뼈이식·회복', '계획에 따라 이식을 진행하고 이식 부위의 회복을 확인합니다.', 'images/뼈이식임플란트순서_3.png'],
+        ['04', '임플란트 식립', '뼈가 안정되면 상태에 맞춰 임플란트 식립과 보철을 진행합니다.', 'images/뼈이식임플란트순서_4.png']
+      ],
+      detailsTitle: '뼈이식 임플란트 장점',
+      details: [
+        ['식립 기반 보완', '부족한 잇몸뼈의 폭·높이를 보완해 식립 조건을 만듭니다.', '진단 후 필요 여부 결정'],
+        ['치조골 보존', '발치 후 뼈 형태를 유지하는 데 도움이 될 수 있습니다.', '발치 상태에 따라 적용'],
+        ['안정적인 고정', '임플란트가 버틸 수 있는 뼈 조건을 확보합니다.', '이식 범위는 개인별 상이'],
+        ['단계별 계획', '회복 상태를 확인하며 다음 단계를 진행합니다.', '기간은 상태에 따라 달라짐']
+      ],
+      faqs: [['뼈이식은 반드시 필요한가요?', '임플란트 식립 위치와 뼈 상태를 확인한 뒤 결정합니다.'], ['뼈이식 후 바로 임플란트를 하나요?', '이식 범위와 안정성에 따라 순서와 기간이 달라집니다.']]
+    },
+    {
+      id: 'full',
+      title: '전체 임플란트',
+      kicker: 'IMPLANT · FULL ARCH',
+      intro: '여러 치아를 상실했거나 기능 회복이 필요한 경우, 전체 교합과 잇몸 상태를 함께 계획합니다.',
+      stepsTitle: '전체 임플란트 순서',
+      steps: [
+        ['01', '전체 검진', '남은 치아·잇몸·교합 상태를 종합적으로 확인합니다.', 'images/전체임플란트순서_1.png'],
+        ['02', '교합·보철 설계', '전체 보철의 형태와 위치, 저작 기능을 함께 계획합니다.', 'images/전체임플란트순서_2.png'],
+        ['03', '단계별 식립', '치료 계획에 따라 식립과 임시 보철을 단계적으로 진행합니다.', 'images/전체임플란트순서_3.png'],
+        ['04', '최종 보철·관리', '최종 보철을 장착하고 정기검진과 위생관리를 안내합니다.', 'images/전체임플란트순서_4.png']
+      ],
+      detailsTitle: '전체 임플란트 장점',
+      details: [
+        ['기능 회복', '저작과 발음까지 고려해 전체적인 기능을 회복합니다.', '개인별 계획 수립'],
+        ['교합 균형', '얼굴·교합·치아 형태를 반영해 설계합니다.', '진단 후 범위 결정'],
+        ['단계적 진행', '상태에 맞춰 식립과 보철을 나눠 진행할 수 있습니다.', '치료 기간은 개인별 상이'],
+        ['장기 유지관리', '정기검진과 위생관리로 결과를 오래 유지합니다.', '병원 관리 기준 적용']
+      ],
+      faqs: [['전체 임플란트는 누구에게 필요한가요?', '치아 상실 범위와 남은 치아 상태를 종합해 결정합니다.'], ['틀니와 비교하면 어떤 차이가 있나요?', '상태와 선호도에 따라 선택지가 달라지므로 상담이 필요합니다.']]
+    },
+    {
+      id: 'revision',
+      title: '임플란트 재수술',
+      kicker: 'IMPLANT · REVISION',
+      intro: '기존 임플란트의 염증·동요·교합 문제를 확인하고, 제거와 재식립이 필요한지 상태를 검토합니다.',
+      stepsTitle: '임플란트 재수술 순서',
+      steps: [
+        ['01', '원인 진단', '염증·동요·교합 문제의 원인을 영상과 검진으로 확인합니다.', 'images/임플란트재수술순서_1.png'],
+        ['02', '조직 평가', '뼈와 잇몸 상태를 살펴 재식립 가능성과 필요 처치를 판단합니다.', 'images/임플란트재수술순서_2.png'],
+        ['03', '제거·재식립', '계획에 따라 제거·이식·재식립을 단계적으로 진행합니다.', 'images/임플란트재수술순서_3.png'],
+        ['04', '회복·유지 관리', '회복 과정을 점검하고 정기검진 계획을 안내합니다.', 'images/임플란트재수술순서_4.png']
+      ],
+      detailsTitle: '임플란트 재수술 장점',
+      details: [
+        ['원인 중심 진단', '실패·염증의 원인을 먼저 확인해 재치료 방향을 잡습니다.', '영상 진단 필요'],
+        ['조직 상태 평가', '뼈·잇몸 상태를 기준으로 재식립 시기를 판단합니다.', '뼈이식 동반 여부 검토'],
+        ['맞춤 재치료', '제거와 재식립을 개인 상태에 맞춰 계획합니다.', '상담 후 방법 확정'],
+        ['장기 안정성', '회복과 정기검진으로 재발 위험을 관리합니다.', '개인별 예후 설명']
+      ],
+      faqs: [['임플란트 재수술은 언제 필요한가요?', '염증, 동요, 뼈 소실 등 상태를 확인한 뒤 필요 여부를 판단합니다.'], ['재수술 후 바로 새 임플란트를 식립하나요?', '뼈와 잇몸 상태에 따라 즉시 재식립 또는 회복 후 진행으로 달라집니다.']]
+    }
   ],
   orthodontics: [
     { id: 'general', title: '일반교정', kicker: 'ORTHODONTICS · GENERAL', intro: '전체 치아의 배열과 교합을 종합적으로 확인해 단계별 교정 계획을 세웁니다.', steps: [['01', '정밀 진단', '치아·잇몸·교합 상태를 확인합니다.'], ['02', '치료 설계', '장치와 목표, 예상 과정을 안내합니다.'], ['03', '정기 조정', '치아 이동과 구강위생을 점검합니다.'], ['04', '유지 장치', '교정 후 유지관리 계획을 세웁니다.']], detailsTitle: '일반교정 안내', details: [['치아 배열', '공간과 위치를 확인', '개인별 목표 설정'], ['교합', '기능적인 맞물림을 검토', '정밀 진단 후 계획'], ['유지관리', '치료 결과를 오래 유지', '유지장치 안내']], faqs: [['교정장치는 어떻게 결정하나요?', '치료 목표와 구강 상태를 확인한 뒤 상담합니다.'], ['정기 내원은 얼마나 자주 하나요?', '치료 단계와 장치에 따라 내원 주기를 안내합니다.']] },
@@ -404,7 +504,19 @@ function menuSectionMarkup(section, index) {
     ? `<div class="doctor-profile"><figure class="doctor-portrait"><img src="images/doctor.png" alt="광명 이안치과 대표원장" width="360" height="450" loading="lazy"></figure><div class="doctor-profile-copy"><p class="eyebrow warm">CHIEF DIRECTOR</p><h3>대표원장</h3><p>진단부터 치료 계획까지 직접 설명하며, 환자분이 안심하고 선택할 수 있도록 진료합니다.</p></div></div>`
     : '';
   const spaceCarousel = section.id === 'space' && section.slides ? spaceCarouselMarkup(section.slides) : '';
-  return `<section id="${section.id}" class="section ${tone} menu-section"><div class="container"><div class="section-heading"><p class="eyebrow warm">${section.kicker}</p><h2>${section.title}</h2><p>${section.intro}</p></div>${doctorProfile}${spaceCarousel}<div class="process-grid rich-process-grid menu-section-process">${section.steps.map(step => `<div class="process-step"><span>${step[0]}</span><h3>${step[1]}</h3><p>${step[2]}</p></div>`).join('')}</div><div class="rich-detail-grid menu-section-details">${section.details.map((item, detailIndex) => `<article class="rich-detail-card"><span>0${detailIndex + 1}</span><h3>${item[0]}</h3><p>${item[1]}</p><small>${item[2]}</small></article>`).join('')}</div><div class="faq-list menu-section-faq">${section.faqs.map(item => `<details><summary>${item[0]}<span>+</span></summary><p>${item[1]}</p></details>`).join('')}</div></div></section>`;
+  const stepsTitle = section.stepsTitle ? `<h3 class="menu-section-subtitle">${section.stepsTitle}</h3>` : '';
+  const detailsTitle = section.detailsTitle ? `<h3 class="menu-section-subtitle">${section.detailsTitle}</h3>` : '';
+  const hasStepImages = section.steps?.some(step => step[3]);
+  const processClass = hasStepImages
+    ? 'menu-section-process menu-section-process-images'
+    : 'process-grid rich-process-grid menu-section-process';
+  const stepsMarkup = section.steps.map(step => {
+    const label = step[3] ? `STEP ${step[0]}` : step[0];
+    const copy = `<span>${label}</span><h3>${step[1]}</h3><p>${step[2]}</p>`;
+    if (!step[3]) return `<div class="process-step">${copy}</div>`;
+    return `<div class="process-step process-step-media"><figure class="process-step-figure"><img src="${step[3]}" alt="${step[1]}" width="640" height="480" loading="lazy" onerror="this.remove()"></figure><div class="process-step-copy">${copy}</div></div>`;
+  }).join('');
+  return `<section id="${section.id}" class="section ${tone} menu-section"><div class="container"><div class="section-heading"><p class="eyebrow warm">${section.kicker}</p><h2>${section.title}</h2><p>${section.intro}</p></div>${doctorProfile}${spaceCarousel}${stepsTitle}<div class="${processClass}">${stepsMarkup}</div>${detailsTitle}<div class="rich-detail-grid menu-section-details">${section.details.map((item, detailIndex) => `<article class="rich-detail-card"><span>0${detailIndex + 1}</span><h3>${item[0]}</h3><p>${item[1]}</p><small>${item[2]}</small></article>`).join('')}</div><div class="faq-list menu-section-faq">${section.faqs.map(item => `<details><summary>${item[0]}<span>+</span></summary><p>${item[1]}</p></details>`).join('')}</div></div></section>`;
 }
 
 function hubHeroMarkup(data, sections, options = {}) {
